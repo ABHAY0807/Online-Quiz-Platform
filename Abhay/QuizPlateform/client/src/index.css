@@ -1,0 +1,36 @@
+.neon-blue-glow {
+  text-shadow:
+    0 0 5px #3b82f6,
+    0 0 10px #3b82f6,
+    0 0 20px #3b82f6,
+    0 0 40px #60a5fa;
+}
+/* index.css */
+/* Neon purple glow for the quiz title */
+.neon-purple-glow {
+  text-shadow:
+    0 0 3px #d8b4fe,
+    0 0 8px #a855f7,
+    0 0 12px #9333ea,
+    0 0 18px #7e22ce;
+}
+
+/* Glowing effect for the heading border + text */
+.glow-header {
+  text-shadow:
+    0 0 5px rgba(255, 192, 203, 0.6),
+    0 0 10px rgba(255, 105, 180, 0.8),
+    0 0 15px rgba(255, 105, 180, 1);
+  border-color: rgba(255, 105, 180, 0.9);
+}
+
+.glow-header {
+  text-shadow: 0 0 8px rgba(34, 211, 238, 0.6); /* subtle cyan glow */
+}
+.glow-subtext {
+  text-shadow: 0 0 6px rgba(129, 140, 248, 0.7); /* soft indigo glow */
+}
+
+.neon-text {
+  text-shadow: 0 0 5px #f472b6, 0 0 10px #f472b6, 0 0 20px #f472b6;
+}
