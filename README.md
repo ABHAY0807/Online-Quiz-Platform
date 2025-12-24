@@ -56,8 +56,5 @@ QuizMaster is a full-stack online quiz platform designed to provide an engaging 
 - Create quizzes or attempt available quizzes
 - View your scores and compare with others on the leaderboard
 
-## License
-This project is licensed under the MIT License.
-
 ## Author
-Your Name
+Abhay Solanki 
